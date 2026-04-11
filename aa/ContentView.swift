@@ -15,6 +15,13 @@ struct ContentView: View {
                 .foregroundStyle(.tint)
             Text("Hello, world!")
             Text("Hello, world!")
+            Text("Hello, world!")
+            Button {
+                Text("我是主播")
+            } label: {
+                
+            }
+
         }
         .padding()
     }
